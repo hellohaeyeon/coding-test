@@ -1,0 +1,25 @@
+﻿# Python
+__pycache__/
+*.py[cod]
+.venv/
+
+# Java
+*.class
+
+# C and C++ build output
+*.o
+*.obj
+*.exe
+*.out
+*.pdb
+*.ilk
+
+# Node.js
+node_modules/
+
+# Editor and operating system files
+.vscode/
+.idea/
+*.swp
+.DS_Store
+Thumbs.db
